@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200">
+  <rect width="100%" height="100%" fill="#ffffff" stroke="#e5e7eb" />
+  <text x="20" y="40" font-family="Arial" font-size="18" fill="#111827">{
+  "answer": "Customer B increased purchases after targeted email campaign.",
+  "sources": [ { "id": "...", "score": 0.65 } ],
+  "latency": 5.4
+}</text>
+</svg>

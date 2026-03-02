@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200">
+  <rect width="100%" height="100%" fill="#111827" />
+  <text x="20" y="40" font-family="monospace" font-size="20" fill="#9CA3AF">uvicorn app.main:app --reload --host 0.0.0.0 --port 8000</text>
+  <text x="20" y="80" font-family="monospace" font-size="16" fill="#10B981">INFO:     Started server process</text>
+  <text x="20" y="110" font-family="monospace" font-size="16" fill="#F59E0B">POST /query 200</text>
+</svg>

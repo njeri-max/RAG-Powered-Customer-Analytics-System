@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venvE/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env files
+.env
+
+# Output / runtime artifacts
+outputs/
+uvicorn.log
+mlflow.db
+mlruns/
+
+# caches
+.cache/
+.transformers/
+/.hf/
+
+# VSCode
+.vscode/

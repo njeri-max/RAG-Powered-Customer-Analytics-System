@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sentence-transformers
+transformers
+torch
+pinecone-client
+scikit-learn
+numpy
+pydantic
+python-dotenv
+mlflow
+requests
+python-multipart

@@ -1,0 +1,95 @@
+{
+  "info": {
+    "name": "RAG Customer Analytics - Demo",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_postman_id": "rag-demo-collection"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Ingest sample documents",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "[\n  {\n    \"text\": \"Customer A churn rate increased by 5% after pricing change in Q4.\",\n    \"metadata\": {\"source\":\"report_q4\", \"customer\":\"A\"}\n  },\n  {\n    \"text\": \"Customer B increased purchases after targeted email campaign.\",\n    \"metadata\": {\"source\":\"email_campaign\", \"customer\":\"B\"}\n  },\n  {\n    \"text\": \"Overall NPS improved by 2 points when new support process was introduced.\",\n    \"metadata\": {\"source\":\"support_review\"}\n  }\n]"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/ingest",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "ingest"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Query: customers with increased purchases",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"question\": \"Which customers showed increased purchases and why?\",\n  \"top_k\": 3\n}"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/query",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "query"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Dump (demo)",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/dump",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "dump"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="200">
+  <rect width="100%" height="100%" fill="#eef2ff" />
+  <text x="20" y="40" font-family="Arial" font-size="18" fill="#4F46E5">ngrok public URL</text>
+  <text x="20" y="70" font-family="Arial" font-size="14" fill="#0F172A">https://abcd-1234.ngrok.io</text>
+</svg>
